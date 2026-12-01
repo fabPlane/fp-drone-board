@@ -213,7 +213,7 @@
   {
    "reference": "L1",
    "at": [
-    "55",
+    "52.9",
     "18"
    ],
    "rotation": [
@@ -224,11 +224,11 @@
   {
    "reference": "L2",
    "at": [
-    "70",
-    "38"
+    "69",
+    "37.6"
    ],
    "rotation": [
-    "0"
+    "90"
    ],
    "layer": "F.Cu"
   },
@@ -420,5 +420,5 @@
    "layer": "F.Cu"
   }
  ],
- "basis": "onboard: fixed parts at their source poses (board.kicad_pcb)"
+ "basis": "onboard: fixed parts at their source poses (board.kicad_pcb); L1 and L2 moved 2026-12-01 (plan inductors-clear: courtyard overlaps with U11 and J7)"
 }

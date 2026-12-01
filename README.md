@@ -6,8 +6,8 @@ STM32H743 flight controller running PX4 on the same board. A fabPlane (fabdesk) 
 **Status: work in progress. Routed, not yet clean. Do not fabricate.**
 
 Board checks on `board.kicad_pcb` (fabPlane `board_check`, 2026-12-01): every connection routed (0 open),
-schematic and board agree, power track widths pass. Still failing: 8 DRC errors and 5 of 12 differential pairs
-not coupled (see Known gaps).
+schematic and board agree, power track widths pass, fixed parts in place. Still failing: 5 DRC errors and 4 of 12
+differential pairs not coupled (see Known gaps).
 
 ![top](docs/board-top.png)
 
@@ -36,8 +36,8 @@ not coupled (see Known gaps).
 ## Known gaps
 
 - **The SoM pinout is a placeholder.** The DF40 pin assignment was chosen for this carrier, not taken from a module datasheet. Remap J1 and J2 to the chosen QCS6490 module before anything else.
-- **8 DRC errors.** Two courtyard overlaps from hand placement (inductor L1 against U11, L2 against the microSD socket J7): the inductors must move. One ground via and stub inside a keep-out near J3. Four hole-clearance markers inside the USB-C footprint itself (its shell pads against its own locating holes).
-- **5 differential pairs not coupled** (CSI0 clock, D1, D2; CSI1 D2; SoM USB): routed, but the two halves run apart for most of their length.
+- **5 DRC errors.** Four hole-clearance markers inside the USB-C footprint itself (its shell pads against its own locating holes), and one copper item inside a footprint keep-out.
+- **4 differential pairs routed apart** (CSI0 clock, D1, D2; CSI1 D2): connected, but the two halves run separately for part of their length. The router could not couple them through the 0.4 mm connector fan-out; they need hand routing or a placement change.
 - **Vias in pads.** The router placed about 200 vias in solder pads. The requirements record a decision to order epoxy-filled, copper-capped vias; that decision was made by the agent and needs the owner's confirmation.
 - **No design review, silkscreen pass or release package yet.**
 - **Impedance not solved.** Differential pair width and gap (CSI 100 ohm, USB 90 ohm) are starting values, not solved on a fab stack-up.
