@@ -26,7 +26,15 @@
   "scoped_rules": [],
   "basis": "copied from the source .kicad_pro",
   "native_project_rules": false,
-  "native_project_rules_basis": "the source is a routed board: its own .kicad_pro classes and .kicad_dru scoped rules are the authority for edits; proposedRules replaces them with this proposal (bare-board flow)"
+  "native_project_rules_basis": "the source is a routed board: its own .kicad_pro classes and .kicad_dru scoped rules are the authority for edits; proposedRules replaces them with this proposal (bare-board flow)",
+  "via_in_pad": {
+   "allow": true,
+   "basis": "Agent decision 2026-12-01, to be confirmed by the owner: 0.4 mm pitch SoM connectors and a dense 6-layer board; order with epoxy-filled, copper-capped vias (POFV), which the fab offers on 6-layer boards."
+  },
+  "filled_capped_vias": {
+   "allow": true,
+   "basis": "Agent decision 2026-12-01, to be confirmed by the owner: 0.4 mm pitch SoM connectors and a dense 6-layer board; order with epoxy-filled, copper-capped vias (POFV), which the fab offers on 6-layer boards."
+  }
  },
  "stack_policy": {
   "copper_layers": [
@@ -332,5 +340,11 @@
   "A7_widths": "power class widths",
   "A8_pairs": "pair width/layers/coupling",
   "A9_heights": "heights.json"
- }
+ },
+ "lastmile": {
+  "inherited_drc": [
+   "hole_clearance"
+  ]
+ },
+ "lastmile_basis": "hole_clearance: the USB4105 footprint's own shell pads sit 0.17 mm from its locating holes (4 markers on every candidate)."
 }

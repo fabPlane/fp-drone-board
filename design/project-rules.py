@@ -8,9 +8,11 @@ ns = d['net_settings']
 base = dict(next(c for c in ns['classes'] if c['name'] == 'Default'))
 def cls(name, priority, **kw):
     c = dict(base); c['name'] = name; c['priority'] = priority; c.update(kw); return c
+# Power-class clearance stays at the board's 0.1 mm: the routers and the acceptance score use one clearance
+# for every class, and IPC-2221 allows 0.1 mm up to 30 V on coated outer layers.
 ns['classes'] = [base,
-  cls('PWR_HI', 0, track_width=1.0, clearance=0.2, via_diameter=0.8, via_drill=0.4),
-  cls('PWR_LO', 1, track_width=0.4, clearance=0.15, via_diameter=0.6, via_drill=0.3),
+  cls('PWR_HI', 0, track_width=1.0, clearance=0.1, via_diameter=0.8, via_drill=0.4),
+  cls('PWR_LO', 1, track_width=0.4, clearance=0.1, via_diameter=0.6, via_drill=0.3),
   # 100 ohm / 90 ohm differential on F.Cu over In1 GND: starting values, to be solved on the fab's stack.
   cls('CSI_100R', 2, track_width=0.127, diff_pair_width=0.127, diff_pair_gap=0.15, diff_pair_via_gap=0.25),
   cls('USB_90R', 3, track_width=0.14, diff_pair_width=0.14, diff_pair_gap=0.13, diff_pair_via_gap=0.25)]

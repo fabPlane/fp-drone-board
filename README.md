@@ -3,7 +3,13 @@
 A 90 x 64 mm, 6-layer carrier board: a QCS6490 system-on-module as the companion computer and an
 STM32H743 flight controller running PX4 on the same board. A fabPlane (fabdesk) project.
 
-**Status: work in progress. Placed, not routed. Do not fabricate.**
+**Status: work in progress. Routed, not yet clean. Do not fabricate.**
+
+Board checks on `board.kicad_pcb` (fabPlane `board_check`, 2026-12-01): every connection routed (0 open),
+schematic and board agree, power track widths pass. Still failing: 8 DRC errors and 5 of 12 differential pairs
+not coupled (see Known gaps).
+
+![top](docs/board-top.png)
 
 ## What is on it
 
@@ -20,7 +26,8 @@ STM32H743 flight controller running PX4 on the same board. A fabPlane (fabdesk) 
 | --- | --- |
 | `design/gen-netlist.ts` | The source of the circuit. `bun design/gen-netlist.ts` writes `circuit.netlist.json` and `design/layout-groups.json`. |
 | `circuit.netlist.json` | The netlist fabPlane's `circuit_build` compiles. |
-| `board.kicad_pcb`, `board.kicad_sch`, `board.kicad_pro` | The built KiCad board (connectors and main ICs placed by hand, small parts not yet placed), generated schematic, project. |
+| `board.kicad_pcb`, `board.kicad_sch`, `board.kicad_pro`, `board.kicad_dru` | The routed KiCad board (connectors and main ICs placed by hand, the rest by the placer; routed by TraceMaker and KiCadRoutingTools), generated schematic, project and rules. |
+| `docs/board-*.png` | Pictures of the top, bottom and inner signal layers. |
 | `design/project-rules.py` | Net classes and fab minimums for `board.kicad_pro`. Run it only while no fabPlane session has the project open. |
 | `design/symbol-pins.json` | Pin lists of the symbols used, for the generator's no-connects. |
 | `.fabdesk/board/requirements/` | The board's acceptance requirements from `board_check` onboarding. |
@@ -29,7 +36,10 @@ STM32H743 flight controller running PX4 on the same board. A fabPlane (fabdesk) 
 ## Known gaps
 
 - **The SoM pinout is a placeholder.** The DF40 pin assignment was chosen for this carrier, not taken from a module datasheet. Remap J1 and J2 to the chosen QCS6490 module before anything else.
-- **Not routed.** Placement seeds routed with 10-23 connections open in trial runs; no layout has been accepted.
+- **8 DRC errors.** Two courtyard overlaps from hand placement (inductor L1 against U11, L2 against the microSD socket J7): the inductors must move. One ground via and stub inside a keep-out near J3. Four hole-clearance markers inside the USB-C footprint itself (its shell pads against its own locating holes).
+- **5 differential pairs not coupled** (CSI0 clock, D1, D2; CSI1 D2; SoM USB): routed, but the two halves run apart for most of their length.
+- **Vias in pads.** The router placed about 200 vias in solder pads. The requirements record a decision to order epoxy-filled, copper-capped vias; that decision was made by the agent and needs the owner's confirmation.
+- **No design review, silkscreen pass or release package yet.**
 - **Impedance not solved.** Differential pair width and gap (CSI 100 ohm, USB 90 ohm) are starting values, not solved on a fab stack-up.
 - **To check against datasheets:** camera connector contact numbering and cable orientation, USB-C CC handling (5.1 k pull-downs are fitted and CC also goes to the SoM), inductor saturation current on the 5 V and 3.8 V bucks, the TVS clamp voltage against the bucks' 38 V limit at 6S.
 - **No per-port current limiting** on the 5 V peripheral outputs.

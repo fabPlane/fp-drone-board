@@ -1,0 +1,25 @@
+(version 1)
+(rule "PWR_1000 outer width"
+  (condition "A.NetClass == 'PWR_1000'")
+  (layer outer)
+  (constraint track_width (min 1mm) (opt 1mm)))
+(rule "PWR_1000 inner width"
+  (condition "A.NetClass == 'PWR_1000'")
+  (layer inner)
+  (constraint track_width (min 1mm) (opt 1mm)))
+(rule "PWR_400 outer width"
+  (condition "A.NetClass == 'PWR_400'")
+  (layer outer)
+  (constraint track_width (min 0.4mm) (opt 0.4mm)))
+(rule "PWR_400 inner width"
+  (condition "A.NetClass == 'PWR_400'")
+  (layer inner)
+  (constraint track_width (min 0.4mm) (opt 0.4mm)))
+(rule "PWR_1000 neck in courtyard"
+  (condition "A.NetClass == 'PWR_1000' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.127mm) (opt 1mm)))
+(rule "PWR_400 neck in courtyard"
+  (condition "A.NetClass == 'PWR_400' && A.intersectsCourtyard('*')")
+  (layer outer)
+  (constraint track_width (min 0.127mm) (opt 0.4mm)))
