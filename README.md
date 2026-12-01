@@ -36,10 +36,13 @@ differential pairs not coupled (see Known gaps).
 ## Known gaps
 
 - **The SoM pinout is a placeholder.** The DF40 pin assignment was chosen for this carrier, not taken from a module datasheet. Remap J1 and J2 to the chosen QCS6490 module before anything else.
-- **5 DRC errors.** Four hole-clearance markers inside the USB-C footprint itself (its shell pads against its own locating holes), and one copper item inside a footprint keep-out.
+- **5 DRC errors.** Four hole-clearance markers inside the USB-C footprint itself (its shell pads against its own locating holes). One "items not allowed" marker on the ground via at J3's mounting pad (73.1, 2.6): no keep-out is drawn there, and the microSD and BMI088 footprints' keep-out areas have coordinates far off the board in the file, so this may be a misplaced footprint keep-out rather than a real conflict. Not resolved.
 - **4 differential pairs routed apart** (CSI0 clock, D1, D2; CSI1 D2): connected, but the two halves run separately for part of their length. The router could not couple them through the 0.4 mm connector fan-out; they need hand routing or a placement change.
 - **Vias in pads.** The router placed about 200 vias in solder pads. The requirements record a decision to order epoxy-filled, copper-capped vias; that decision was made by the agent and needs the owner's confirmation.
-- **No design review, silkscreen pass or release package yet.**
+- **Power tracks too thin for the declared currents** (review heating check, 1 mm tracks today): 5V, VSOM and BSOM_SW want at least 1.13 mm; B5V_SW 2.25 mm; VBAT_IN 3.75 mm. They need pours or wider tracks.
+- **Design review open:** 21 of 58 findings open, 4 must-fix (`docs/review-2026-12-01.md`; it predates the silkscreen pass). Among them: decoupling capacitors C38 and C40 sit too far from their STM32 supply pins, and there are a few dangling stubs and vias.
+- **Silkscreen:** 130 reference labels placed clean; 10 are hidden because nothing fits (C49, C51, R3, R4, R10, R20, R28, R30, R32, R39).
+- **No release package.** BOM choices, the fab stack-up and Gerbers are not done.
 - **Impedance not solved.** Differential pair width and gap (CSI 100 ohm, USB 90 ohm) are starting values, not solved on a fab stack-up.
 - **To check against datasheets:** camera connector contact numbering and cable orientation, USB-C CC handling (5.1 k pull-downs are fitted and CC also goes to the SoM), inductor saturation current on the 5 V and 3.8 V bucks, the TVS clamp voltage against the bucks' 38 V limit at 6S.
 - **No per-port current limiting** on the 5 V peripheral outputs.

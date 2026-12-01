@@ -211,7 +211,7 @@
      "VBAT_IN",
      "VSOM"
     ],
-    "basis": "onboard from .kicad_pro class 'PWR_HI' (width 1 mm). Current not supplied: the agent should confirm the width from the expected current (IPC-2221)."
+    "basis": "onboard from .kicad_pro class 'PWR_HI' (width 1 mm). The 2026-12-01 review's heating check wants more at the declared currents: 5V, VSOM, BSOM_SW >= 1.13 mm; B5V_SW >= 2.25 mm; VBAT_IN >= 3.75 mm. Not yet widened or poured: open item."
    },
    "PWR_400": {
     "source_class": "PWR_LO",
