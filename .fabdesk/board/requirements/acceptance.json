@@ -1,0 +1,336 @@
+{
+ "schema": "FLOW_ACCEPTANCE_V1",
+ "status": "ONBOARD_PROPOSAL",
+ "purpose": "Generated acceptance for qcs6490-px4-carrier from board.kicad_pcb; review before relying on it.",
+ "authority": {
+  "circuit": "requirements/circuit.json",
+  "mechanical": "requirements/mechanical.json",
+  "heights": "requirements/heights.json"
+ },
+ "heights": {
+  "F_max_mm": 1000000000,
+  "B_max_mm": 1000000000,
+  "basis": "no height limits supplied"
+ },
+ "manufacturing_rules": {
+  "adopted": {
+   "min_track_width": 0.127,
+   "min_clearance": 0.1,
+   "default_class": {
+    "track_width": 0.127,
+    "clearance": 0.1,
+    "via_diameter": 0.45,
+    "via_drill": 0.2
+   }
+  },
+  "scoped_rules": [],
+  "basis": "copied from the source .kicad_pro",
+  "native_project_rules": false,
+  "native_project_rules_basis": "the source is a routed board: its own .kicad_pro classes and .kicad_dru scoped rules are the authority for edits; proposedRules replaces them with this proposal (bare-board flow)"
+ },
+ "stack_policy": {
+  "copper_layers": [
+   "F.Cu",
+   "In1.Cu",
+   "In2.Cu",
+   "In3.Cu",
+   "In4.Cu",
+   "B.Cu"
+  ],
+  "plane_layers": [
+   "In1.Cu",
+   "In4.Cu"
+  ],
+  "no_track_layers": [
+   "In1.Cu",
+   "In4.Cu"
+  ],
+  "ground_net": "GND",
+  "via_spans": {
+   "through": [
+    "F.Cu",
+    "B.Cu"
+   ]
+  }
+ },
+ "net_classes": {
+  "tap_rule": "A branch whose removal cuts off only tap pads may be as narrow as the widest tap minimum on it (C6 lastmile89 rule; categories and bases in tap_pads).",
+  "tap_pads": {
+   "_format": "net -> {REF.PAD: {width (mm), basis}}",
+   "5V": {
+    "R3.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R22.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R5.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    }
+   },
+   "VBAT": {
+    "R2.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R6.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    }
+   },
+   "VSOM": {
+    "R7.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R9.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    }
+   },
+   "3V3": {
+    "R36.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R34.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R31.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R32.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R35.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R21.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R19.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R30.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R37.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R20.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R29.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R33.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R10.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    }
+   },
+   "3V3_SENS": {
+    "R28.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R24.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R27.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    }
+   },
+   "SOM_1V8": {
+    "R39.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    },
+    "R12.2": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    }
+   },
+   "FMU_USB_VBUS": {
+    "R40.1": {
+     "width": 0.15,
+     "basis": "resistor >= 100 ohm: under 60 mA at rail voltages up to 6 V"
+    }
+   }
+  },
+  "neck_allowance": "Power tracks may neck to the board minimum within 1.0 mm of a pad.",
+  "net_current_A": {
+   "VBAT_IN": 4,
+   "VBAT": 4,
+   "5V": 3,
+   "VSOM": 3,
+   "3V3": 1,
+   "B5V_SW": 3,
+   "BSOM_SW": 3
+  },
+  "class_clearance": 0.1,
+  "router_width_rules": {
+   "neck_floor_mm": 0.127
+  },
+  "classes": {
+   "PWR_1000": {
+    "source_class": "PWR_HI",
+    "track_width": 1,
+    "inner_track_width": 1,
+    "nets": [
+     "5V",
+     "B5V_SW",
+     "BSOM_SW",
+     "VBAT",
+     "VBAT_IN",
+     "VSOM"
+    ],
+    "basis": "onboard from .kicad_pro class 'PWR_HI' (width 1 mm). Current not supplied: the agent should confirm the width from the expected current (IPC-2221)."
+   },
+   "PWR_400": {
+    "source_class": "PWR_LO",
+    "track_width": 0.4,
+    "inner_track_width": 0.4,
+    "nets": [
+     "3V3",
+     "3V3A",
+     "3V3_SENS",
+     "B3V3_SW",
+     "FMU_USB_VBUS",
+     "SOM_1V8",
+     "USB_VBUS"
+    ],
+    "basis": "onboard from .kicad_pro class 'PWR_LO' (width 0.4 mm). Current not supplied: the agent should confirm the width from the expected current (IPC-2221)."
+   },
+   "PAIR_CSI_100R": {
+    "source_class": "CSI_100R",
+    "track_width": 0.127,
+    "diff_pair_width": 0.127,
+    "diff_pair_gap": 0.15,
+    "layers": [
+     "F.Cu",
+     "In2.Cu",
+     "In3.Cu",
+     "B.Cu"
+    ],
+    "escape_layers": [
+     "F.Cu",
+     "B.Cu"
+    ],
+    "escape_allowance_mm": 4,
+    "inner_stray_mm": 1000000000,
+    "pairs": [
+     [
+      "CSI0_CLK_P",
+      "CSI0_CLK_N"
+     ],
+     [
+      "CSI0_D0_P",
+      "CSI0_D0_N"
+     ],
+     [
+      "CSI0_D1_P",
+      "CSI0_D1_N"
+     ],
+     [
+      "CSI0_D2_P",
+      "CSI0_D2_N"
+     ],
+     [
+      "CSI0_D3_P",
+      "CSI0_D3_N"
+     ],
+     [
+      "CSI1_CLK_P",
+      "CSI1_CLK_N"
+     ],
+     [
+      "CSI1_D0_P",
+      "CSI1_D0_N"
+     ],
+     [
+      "CSI1_D1_P",
+      "CSI1_D1_N"
+     ],
+     [
+      "CSI1_D2_P",
+      "CSI1_D2_N"
+     ],
+     [
+      "CSI1_D3_P",
+      "CSI1_D3_N"
+     ]
+    ],
+    "intra_pair_skew_max_mm": 2.5,
+    "min_coupled_share": 0.5,
+    "coupling_applies_from_mm": 7,
+    "neck_min_width_ratio": 0.9,
+    "neck_max_mm": 2.5,
+    "basis": "onboard from .kicad_pro class 'CSI_100R': width/gap as set there; layers = all signal layers (no impedance stack data); coupling rule as C6 (>= 7 mm pairs at least half coupled)."
+   },
+   "PAIR_USB_90R": {
+    "source_class": "USB_90R",
+    "track_width": 0.14,
+    "diff_pair_width": 0.14,
+    "diff_pair_gap": 0.13,
+    "layers": [
+     "F.Cu",
+     "In2.Cu",
+     "In3.Cu",
+     "B.Cu"
+    ],
+    "escape_layers": [
+     "F.Cu",
+     "B.Cu"
+    ],
+    "escape_allowance_mm": 4,
+    "inner_stray_mm": 1000000000,
+    "pairs": [
+     [
+      "FMU_USB_DP",
+      "FMU_USB_DM"
+     ],
+     [
+      "USB_DP",
+      "USB_DM"
+     ]
+    ],
+    "intra_pair_skew_max_mm": 2.5,
+    "min_coupled_share": 0.5,
+    "coupling_applies_from_mm": 7,
+    "neck_min_width_ratio": 0.9,
+    "neck_max_mm": 2.5,
+    "basis": "onboard from .kicad_pro class 'USB_90R': width/gap as set there; layers = all signal layers (no impedance stack data); coupling rule as C6 (>= 7 mm pairs at least half coupled)."
+   }
+  }
+ },
+ "automatic_checks": {
+  "A1_connectivity": "native DRC 0 unconnected",
+  "A2_drc": "0 DRC errors",
+  "A3_parity": "schematic parity 0",
+  "A4_circuit": "circuit.json",
+  "A5_anchors": "mechanical.json anchors",
+  "A6_stack": "no tracks on plane layers",
+  "A7_widths": "power class widths",
+  "A8_pairs": "pair width/layers/coupling",
+  "A9_heights": "heights.json"
+ }
+}

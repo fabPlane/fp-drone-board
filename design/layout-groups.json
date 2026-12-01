@@ -1,0 +1,274 @@
+{
+ "schema": 1,
+ "board": "board.kicad_pcb",
+ "groups": [
+  {
+   "name": "power_in",
+   "role": "core",
+   "refs": [
+    "C1",
+    "D1",
+    "J10",
+    "R1",
+    "U10"
+   ],
+   "anchor": "U10",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "b5v",
+   "role": "core",
+   "refs": [
+    "C2",
+    "C3",
+    "C4",
+    "C5",
+    "C6",
+    "C7",
+    "C8",
+    "C9",
+    "L1",
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "U11"
+   ],
+   "anchor": "U11",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "bsom",
+   "role": "core",
+   "refs": [
+    "C10",
+    "C11",
+    "C12",
+    "C13",
+    "C14",
+    "C15",
+    "C16",
+    "C17",
+    "L2",
+    "R6",
+    "R7",
+    "R8",
+    "R9",
+    "U12"
+   ],
+   "anchor": "U12",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "b3v3",
+   "role": "core",
+   "refs": [
+    "C18",
+    "C19",
+    "C20",
+    "C21",
+    "C22",
+    "C23",
+    "FB1",
+    "FB2",
+    "L3",
+    "R10",
+    "R11",
+    "U13"
+   ],
+   "anchor": "U13",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "som",
+   "role": "core",
+   "refs": [
+    "C24",
+    "C25",
+    "C26",
+    "C27",
+    "J1",
+    "J2",
+    "J3",
+    "R12",
+    "SW1",
+    "SW2"
+   ],
+   "anchor": "J1",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "som_usb",
+   "role": "core",
+   "refs": [
+    "C28",
+    "J4",
+    "R13",
+    "R14",
+    "U20"
+   ],
+   "anchor": "U20",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "csi0",
+   "role": "core",
+   "refs": [
+    "C29",
+    "C30",
+    "C31",
+    "J5",
+    "R15",
+    "U21"
+   ],
+   "anchor": "U21",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "csi1",
+   "role": "core",
+   "refs": [
+    "C32",
+    "C33",
+    "C34",
+    "J6",
+    "R16",
+    "U22"
+   ],
+   "anchor": "U22",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "mcu",
+   "role": "core",
+   "refs": [
+    "C35",
+    "C36",
+    "C37",
+    "C38",
+    "C39",
+    "C40",
+    "C41",
+    "C42",
+    "C43",
+    "C44",
+    "C45",
+    "D2",
+    "D3",
+    "D4",
+    "Q1",
+    "R17",
+    "R18",
+    "R19",
+    "R20",
+    "R21",
+    "R22",
+    "R23",
+    "U1",
+    "Y1"
+   ],
+   "anchor": "U1",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "imu1",
+   "role": "core",
+   "refs": [
+    "C46",
+    "C47",
+    "C48",
+    "R24",
+    "U2"
+   ],
+   "anchor": "U2",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "imu2",
+   "role": "core",
+   "refs": [
+    "C49",
+    "C50",
+    "R25",
+    "R26",
+    "R27",
+    "R28",
+    "U3"
+   ],
+   "anchor": "U3",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "baro",
+   "role": "core",
+   "refs": [
+    "C51",
+    "R29",
+    "R30",
+    "R31",
+    "R32",
+    "U4"
+   ],
+   "anchor": "U4",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "sd",
+   "role": "core",
+   "refs": [
+    "C52",
+    "J7",
+    "R33",
+    "R34",
+    "R35",
+    "R36",
+    "R37"
+   ],
+   "anchor": "J7",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "can",
+   "role": "core",
+   "refs": [
+    "C53",
+    "J20",
+    "J21",
+    "R38",
+    "U5"
+   ],
+   "anchor": "U5",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "link",
+   "role": "core",
+   "refs": [
+    "C54",
+    "C55",
+    "R39",
+    "U6"
+   ],
+   "anchor": "U6",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  },
+  {
+   "name": "fmu_io",
+   "role": "core",
+   "refs": [
+    "J22",
+    "J23",
+    "J24",
+    "J25",
+    "J26",
+    "J27",
+    "J28",
+    "J29",
+    "R40",
+    "R41"
+   ],
+   "anchor": "J28",
+   "why": "design/gen-netlist.ts: parts created for this block"
+  }
+ ]
+}

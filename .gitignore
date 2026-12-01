@@ -1,0 +1,18 @@
+# fabPlane working state (seeds, candidates, review runs); the requirements and placement groups are kept
+.fabdesk/*
+!.fabdesk/board/
+.fabdesk/board/*
+!.fabdesk/board/requirements/
+!.fabdesk/board/layout/
+.fabdesk/board/layout/*
+!.fabdesk/board/layout/groups.json
+.fp-pcb/
+renders/
+reports/
+exports/
+# machine-specific: fabPlane rewrites these on build
+fp-lib-table
+sym-lib-table
+*.bak
+*.kicad_prl
+~*.lck

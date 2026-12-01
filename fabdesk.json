@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "id": "prj_mx41e6dk50a11ace4b",
+  "name": "qcs6490-px4-carrier",
+  "createdAt": "2026-12-01T01:47:12.968Z",
+  "updatedAt": "2026-12-01T01:55:59.210Z",
+  "board": {
+    "layers": 6,
+    "widthMm": 90,
+    "heightMm": 64
+  },
+  "agent": {},
+  "allowedDrcWarnings": []
+}

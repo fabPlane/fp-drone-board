@@ -1,0 +1,2012 @@
+{
+ "Connector_Generic:Conn_01x02": [
+  {
+   "number": "1",
+   "name": "Pin_1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "Pin_2",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Diode:SMAJ26A": [
+  {
+   "number": "1",
+   "name": "A1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "A2",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Device:R": [
+  {
+   "number": "1",
+   "name": "~",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "~",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Sensor_Energy:INA226": [
+  {
+   "number": "8",
+   "name": "Vbus",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "10",
+   "name": "Vin+",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "9",
+   "name": "Vin-",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "6",
+   "name": "VS",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "1",
+   "name": "A1",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "2",
+   "name": "A0",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "4",
+   "name": "SDA",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "5",
+   "name": "SCL",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "3",
+   "name": "~{Alert}",
+   "type": "PT_OPEN_COLLECTOR"
+  }
+ ],
+ "Device:C": [
+  {
+   "number": "1",
+   "name": "~",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "~",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Regulator_Switching:LMR33630ADDA": [
+  {
+   "number": "2",
+   "name": "VIN",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "3",
+   "name": "EN",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "6",
+   "name": "VCC",
+   "type": "PT_POWER_OUT"
+  },
+  {
+   "number": "1",
+   "name": "GND",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "9",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "7",
+   "name": "BOOT",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "8",
+   "name": "SW",
+   "type": "PT_OUTPUT"
+  },
+  {
+   "number": "5",
+   "name": "FB",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "4",
+   "name": "PG",
+   "type": "PT_OPEN_COLLECTOR"
+  }
+ ],
+ "Device:L": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Regulator_Switching:TLV62569DBV": [
+  {
+   "number": "4",
+   "name": "VIN",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "1",
+   "name": "EN",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "3",
+   "name": "SW",
+   "type": "PT_POWER_OUT"
+  },
+  {
+   "number": "5",
+   "name": "FB",
+   "type": "PT_INPUT"
+  }
+ ],
+ "Device:FerriteBead_Small": [
+  {
+   "number": "1",
+   "name": "~",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "~",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Connector_Generic:Conn_02x40_Odd_Even": [
+  {
+   "number": "1",
+   "name": "Pin_1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "3",
+   "name": "Pin_3",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "5",
+   "name": "Pin_5",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "7",
+   "name": "Pin_7",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "9",
+   "name": "Pin_9",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "11",
+   "name": "Pin_11",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "13",
+   "name": "Pin_13",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "15",
+   "name": "Pin_15",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "17",
+   "name": "Pin_17",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "19",
+   "name": "Pin_19",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "21",
+   "name": "Pin_21",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "23",
+   "name": "Pin_23",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "25",
+   "name": "Pin_25",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "27",
+   "name": "Pin_27",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "29",
+   "name": "Pin_29",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "31",
+   "name": "Pin_31",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "33",
+   "name": "Pin_33",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "35",
+   "name": "Pin_35",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "37",
+   "name": "Pin_37",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "39",
+   "name": "Pin_39",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "41",
+   "name": "Pin_41",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "43",
+   "name": "Pin_43",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "45",
+   "name": "Pin_45",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "47",
+   "name": "Pin_47",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "49",
+   "name": "Pin_49",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "51",
+   "name": "Pin_51",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "53",
+   "name": "Pin_53",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "55",
+   "name": "Pin_55",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "57",
+   "name": "Pin_57",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "59",
+   "name": "Pin_59",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "61",
+   "name": "Pin_61",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "63",
+   "name": "Pin_63",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "65",
+   "name": "Pin_65",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "67",
+   "name": "Pin_67",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "69",
+   "name": "Pin_69",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "71",
+   "name": "Pin_71",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "73",
+   "name": "Pin_73",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "75",
+   "name": "Pin_75",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "77",
+   "name": "Pin_77",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "79",
+   "name": "Pin_79",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "Pin_2",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "4",
+   "name": "Pin_4",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "6",
+   "name": "Pin_6",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "8",
+   "name": "Pin_8",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "10",
+   "name": "Pin_10",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "12",
+   "name": "Pin_12",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "14",
+   "name": "Pin_14",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "16",
+   "name": "Pin_16",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "18",
+   "name": "Pin_18",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "20",
+   "name": "Pin_20",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "22",
+   "name": "Pin_22",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "24",
+   "name": "Pin_24",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "26",
+   "name": "Pin_26",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "28",
+   "name": "Pin_28",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "30",
+   "name": "Pin_30",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "32",
+   "name": "Pin_32",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "34",
+   "name": "Pin_34",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "36",
+   "name": "Pin_36",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "38",
+   "name": "Pin_38",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "40",
+   "name": "Pin_40",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "42",
+   "name": "Pin_42",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "44",
+   "name": "Pin_44",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "46",
+   "name": "Pin_46",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "48",
+   "name": "Pin_48",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "50",
+   "name": "Pin_50",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "52",
+   "name": "Pin_52",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "54",
+   "name": "Pin_54",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "56",
+   "name": "Pin_56",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "58",
+   "name": "Pin_58",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "60",
+   "name": "Pin_60",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "62",
+   "name": "Pin_62",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "64",
+   "name": "Pin_64",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "66",
+   "name": "Pin_66",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "68",
+   "name": "Pin_68",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "70",
+   "name": "Pin_70",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "72",
+   "name": "Pin_72",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "74",
+   "name": "Pin_74",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "76",
+   "name": "Pin_76",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "78",
+   "name": "Pin_78",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "80",
+   "name": "Pin_80",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Switch:SW_Push": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "2",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Connector_Generic_MountingPin:Conn_01x03_MountingPin": [
+  {
+   "number": "1",
+   "name": "Pin_1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "Pin_2",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "3",
+   "name": "Pin_3",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "MP",
+   "name": "MountPin",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Connector:USB_C_Receptacle_USB2.0_16P": [
+  {
+   "number": "S1",
+   "name": "SHIELD",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "A1",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "A12",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "B1",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "B12",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "A4",
+   "name": "VBUS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "A9",
+   "name": "VBUS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "B4",
+   "name": "VBUS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "B9",
+   "name": "VBUS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "A5",
+   "name": "CC1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "B5",
+   "name": "CC2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "A7",
+   "name": "D-",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "B7",
+   "name": "D-",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "A6",
+   "name": "D+",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "B6",
+   "name": "D+",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "A8",
+   "name": "SBU1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "B8",
+   "name": "SBU2",
+   "type": "PT_BIDI"
+  }
+ ],
+ "Power_Protection:USBLC6-2SC6": [
+  {
+   "number": "1",
+   "name": "I/O1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "3",
+   "name": "I/O2",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "5",
+   "name": "VBUS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "6",
+   "name": "I/O1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "4",
+   "name": "I/O2",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Connector_Generic_MountingPin:Conn_01x22_MountingPin": [
+  {
+   "number": "1",
+   "name": "Pin_1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "Pin_2",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "3",
+   "name": "Pin_3",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "4",
+   "name": "Pin_4",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "5",
+   "name": "Pin_5",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "6",
+   "name": "Pin_6",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "7",
+   "name": "Pin_7",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "8",
+   "name": "Pin_8",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "9",
+   "name": "Pin_9",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "10",
+   "name": "Pin_10",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "11",
+   "name": "Pin_11",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "12",
+   "name": "Pin_12",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "13",
+   "name": "Pin_13",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "14",
+   "name": "Pin_14",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "15",
+   "name": "Pin_15",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "16",
+   "name": "Pin_16",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "17",
+   "name": "Pin_17",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "18",
+   "name": "Pin_18",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "19",
+   "name": "Pin_19",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "20",
+   "name": "Pin_20",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "21",
+   "name": "Pin_21",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "22",
+   "name": "Pin_22",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "MP",
+   "name": "MountPin",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Logic_LevelTranslator:TXS0104EPW": [
+  {
+   "number": "6",
+   "name": "NC",
+   "type": "PT_NC"
+  },
+  {
+   "number": "9",
+   "name": "NC",
+   "type": "PT_NC"
+  },
+  {
+   "number": "8",
+   "name": "OE",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "2",
+   "name": "A1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "3",
+   "name": "A2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "4",
+   "name": "A3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "5",
+   "name": "A4",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "1",
+   "name": "V_{CCA}",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "14",
+   "name": "V_{CCB}",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "13",
+   "name": "B1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "12",
+   "name": "B2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "11",
+   "name": "B3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "10",
+   "name": "B4",
+   "type": "PT_BIDI"
+  }
+ ],
+ "MCU_ST_STM32H7:STM32H743VITx": [
+  {
+   "number": "14",
+   "name": "NRST",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "94",
+   "name": "BOOT0",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "20",
+   "name": "VREF+",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "12",
+   "name": "PH0",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "13",
+   "name": "PH1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "97",
+   "name": "PE0",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "98",
+   "name": "PE1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "1",
+   "name": "PE2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "2",
+   "name": "PE3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "3",
+   "name": "PE4",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "4",
+   "name": "PE5",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "5",
+   "name": "PE6",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "37",
+   "name": "PE7",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "38",
+   "name": "PE8",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "39",
+   "name": "PE9",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "40",
+   "name": "PE10",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "41",
+   "name": "PE11",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "42",
+   "name": "PE12",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "43",
+   "name": "PE13",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "44",
+   "name": "PE14",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "45",
+   "name": "PE15",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "81",
+   "name": "PD0",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "82",
+   "name": "PD1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "83",
+   "name": "PD2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "84",
+   "name": "PD3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "85",
+   "name": "PD4",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "86",
+   "name": "PD5",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "87",
+   "name": "PD6",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "88",
+   "name": "PD7",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "55",
+   "name": "PD8",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "56",
+   "name": "PD9",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "57",
+   "name": "PD10",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "58",
+   "name": "PD11",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "59",
+   "name": "PD12",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "60",
+   "name": "PD13",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "61",
+   "name": "PD14",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "62",
+   "name": "PD15",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "48",
+   "name": "VCAP",
+   "type": "PT_POWER_OUT"
+  },
+  {
+   "number": "73",
+   "name": "VCAP",
+   "type": "PT_POWER_OUT"
+  },
+  {
+   "number": "6",
+   "name": "VBAT",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "11",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "27",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "50",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "10",
+   "name": "VSS",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "26",
+   "name": "VSS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "49",
+   "name": "VSS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "74",
+   "name": "VSS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "99",
+   "name": "VSS",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "75",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "19",
+   "name": "VSSA",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "100",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "21",
+   "name": "VDDA",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "22",
+   "name": "PA0",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "23",
+   "name": "PA1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "24",
+   "name": "PA2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "25",
+   "name": "PA3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "28",
+   "name": "PA4",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "29",
+   "name": "PA5",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "30",
+   "name": "PA6",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "31",
+   "name": "PA7",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "67",
+   "name": "PA8",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "68",
+   "name": "PA9",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "69",
+   "name": "PA10",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "70",
+   "name": "PA11",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "71",
+   "name": "PA12",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "72",
+   "name": "PA13",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "76",
+   "name": "PA14",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "77",
+   "name": "PA15",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "34",
+   "name": "PB0",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "35",
+   "name": "PB1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "36",
+   "name": "PB2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "89",
+   "name": "PB3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "90",
+   "name": "PB4",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "91",
+   "name": "PB5",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "92",
+   "name": "PB6",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "93",
+   "name": "PB7",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "95",
+   "name": "PB8",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "96",
+   "name": "PB9",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "46",
+   "name": "PB10",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "47",
+   "name": "PB11",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "51",
+   "name": "PB12",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "52",
+   "name": "PB13",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "53",
+   "name": "PB14",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "54",
+   "name": "PB15",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "15",
+   "name": "PC0",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "16",
+   "name": "PC1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "17",
+   "name": "PC2_C",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "18",
+   "name": "PC3_C",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "32",
+   "name": "PC4",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "33",
+   "name": "PC5",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "63",
+   "name": "PC6",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "64",
+   "name": "PC7",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "65",
+   "name": "PC8",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "66",
+   "name": "PC9",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "78",
+   "name": "PC10",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "79",
+   "name": "PC11",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "80",
+   "name": "PC12",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "7",
+   "name": "PC13",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "8",
+   "name": "PC14",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "9",
+   "name": "PC15",
+   "type": "PT_BIDI"
+  }
+ ],
+ "Device:Crystal_GND24": [
+  {
+   "number": "1",
+   "name": "1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "G",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "4",
+   "name": "G",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "3",
+   "name": "3",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Transistor_FET:2N7002": [
+  {
+   "number": "1",
+   "name": "G",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "3",
+   "name": "D",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "S",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Device:LED": [
+  {
+   "number": "1",
+   "name": "K",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "A",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Sensor_Motion:ICM-20602": [
+  {
+   "number": "4",
+   "name": "SAO/SD0",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "3",
+   "name": "SDA/SDI",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "2",
+   "name": "SCL/SPC",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "5",
+   "name": "~{CS}",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "7",
+   "name": "RESV",
+   "type": "PT_NC"
+  },
+  {
+   "number": "16",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "10",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "11",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "12",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "13",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "15",
+   "name": "GND",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "9",
+   "name": "GND",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "1",
+   "name": "VDDIO",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "6",
+   "name": "INT",
+   "type": "PT_OUTPUT"
+  },
+  {
+   "number": "8",
+   "name": "FSYNC",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "14",
+   "name": "REGOUT",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Sensor_Motion:BMI088": [
+  {
+   "number": "14",
+   "name": "~{CSB1}",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "5",
+   "name": "~{CSB2}",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "8",
+   "name": "SCK/SCL",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "9",
+   "name": "SDI/SDA",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "15",
+   "name": "SDO1",
+   "type": "PT_OUTPUT"
+  },
+  {
+   "number": "10",
+   "name": "SDO2",
+   "type": "PT_OUTPUT"
+  },
+  {
+   "number": "7",
+   "name": "PS",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "3",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "2",
+   "name": "GNDA",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "4",
+   "name": "GNDA",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "11",
+   "name": "VDDIO",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "6",
+   "name": "GNDIO",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "16",
+   "name": "INT1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "1",
+   "name": "INT2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "12",
+   "name": "INT3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "13",
+   "name": "INT4",
+   "type": "PT_BIDI"
+  }
+ ],
+ "Sensor_Pressure:MS5611-01BA": [
+  {
+   "number": "2",
+   "name": "PS",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "6",
+   "name": "SDO",
+   "type": "PT_OUTPUT"
+  },
+  {
+   "number": "7",
+   "name": "SDI/SDA",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "8",
+   "name": "SCLK",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "4",
+   "name": "CSB",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "5",
+   "name": "CSB",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "1",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "3",
+   "name": "GND",
+   "type": "PT_POWER_IN"
+  }
+ ],
+ "Connector:Micro_SD_Card_Det_Hirose_DM3AT": [
+  {
+   "number": "1",
+   "name": "DAT2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "2",
+   "name": "DAT3/CD",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "3",
+   "name": "CMD",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "4",
+   "name": "VDD",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "5",
+   "name": "CLK",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "6",
+   "name": "VSS",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "7",
+   "name": "DAT0",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "8",
+   "name": "DAT1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "10",
+   "name": "DET_A",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "9",
+   "name": "DET_B",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "11",
+   "name": "SHIELD",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Interface_CAN_LIN:TCAN332": [
+  {
+   "number": "1",
+   "name": "TXD",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "4",
+   "name": "RXD",
+   "type": "PT_TRISTATE"
+  },
+  {
+   "number": "5",
+   "name": "NC",
+   "type": "PT_NC"
+  },
+  {
+   "number": "8",
+   "name": "NC",
+   "type": "PT_NC"
+  },
+  {
+   "number": "3",
+   "name": "VCC",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "2",
+   "name": "GND",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "7",
+   "name": "CANH",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "6",
+   "name": "CANL",
+   "type": "PT_BIDI"
+  }
+ ],
+ "Connector_Generic_MountingPin:Conn_01x04_MountingPin": [
+  {
+   "number": "1",
+   "name": "Pin_1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "Pin_2",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "3",
+   "name": "Pin_3",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "4",
+   "name": "Pin_4",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "MP",
+   "name": "MountPin",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Logic_LevelTranslator:TXB0104PW": [
+  {
+   "number": "8",
+   "name": "OE",
+   "type": "PT_INPUT"
+  },
+  {
+   "number": "2",
+   "name": "A1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "3",
+   "name": "A2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "4",
+   "name": "A3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "5",
+   "name": "A4",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "6",
+   "name": "NC",
+   "type": "PT_NC"
+  },
+  {
+   "number": "1",
+   "name": "VCCA",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "7",
+   "name": "GND",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "14",
+   "name": "VCCB",
+   "type": "PT_POWER_IN"
+  },
+  {
+   "number": "9",
+   "name": "NC",
+   "type": "PT_NC"
+  },
+  {
+   "number": "13",
+   "name": "B1",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "12",
+   "name": "B2",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "11",
+   "name": "B3",
+   "type": "PT_BIDI"
+  },
+  {
+   "number": "10",
+   "name": "B4",
+   "type": "PT_BIDI"
+  }
+ ],
+ "Connector_Generic_MountingPin:Conn_01x06_MountingPin": [
+  {
+   "number": "1",
+   "name": "Pin_1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "Pin_2",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "3",
+   "name": "Pin_3",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "4",
+   "name": "Pin_4",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "5",
+   "name": "Pin_5",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "6",
+   "name": "Pin_6",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "MP",
+   "name": "MountPin",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Connector_Generic_MountingPin:Conn_01x10_MountingPin": [
+  {
+   "number": "1",
+   "name": "Pin_1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "Pin_2",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "3",
+   "name": "Pin_3",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "4",
+   "name": "Pin_4",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "5",
+   "name": "Pin_5",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "6",
+   "name": "Pin_6",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "7",
+   "name": "Pin_7",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "8",
+   "name": "Pin_8",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "9",
+   "name": "Pin_9",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "10",
+   "name": "Pin_10",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "MP",
+   "name": "MountPin",
+   "type": "PT_PASSIVE"
+  }
+ ],
+ "Connector_Generic_MountingPin:Conn_01x02_MountingPin": [
+  {
+   "number": "1",
+   "name": "Pin_1",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "2",
+   "name": "Pin_2",
+   "type": "PT_PASSIVE"
+  },
+  {
+   "number": "MP",
+   "name": "MountPin",
+   "type": "PT_PASSIVE"
+  }
+ ]
+}

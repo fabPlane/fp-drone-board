@@ -1,0 +1,1595 @@
+{
+ "components": [
+  {
+   "reference": "C1",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C10",
+   "value": "10u 50V",
+   "pins": {
+    "1": "VBAT",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C11",
+   "value": "10u 50V",
+   "pins": {
+    "1": "VBAT",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C12",
+   "value": "100n 50V",
+   "pins": {
+    "1": "VBAT",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C13",
+   "value": "1u",
+   "pins": {
+    "1": "BSOM_VCC",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C14",
+   "value": "100n",
+   "pins": {
+    "1": "BSOM_BOOT",
+    "2": "BSOM_SW"
+   }
+  },
+  {
+   "reference": "C15",
+   "value": "22u 16V",
+   "pins": {
+    "1": "VSOM",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C16",
+   "value": "22u 16V",
+   "pins": {
+    "1": "VSOM",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C17",
+   "value": "22u 16V",
+   "pins": {
+    "1": "VSOM",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C18",
+   "value": "10u",
+   "pins": {
+    "1": "5V",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C19",
+   "value": "22u",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C2",
+   "value": "10u 50V",
+   "pins": {
+    "1": "VBAT",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C20",
+   "value": "22u",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C21",
+   "value": "10u",
+   "pins": {
+    "1": "3V3_SENS",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C22",
+   "value": "1u",
+   "pins": {
+    "1": "3V3A",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C23",
+   "value": "100n",
+   "pins": {
+    "1": "3V3A",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C24",
+   "value": "22u 16V",
+   "pins": {
+    "1": "VSOM",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C25",
+   "value": "100n",
+   "pins": {
+    "1": "VSOM",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C26",
+   "value": "100n",
+   "pins": {
+    "1": "VSOM",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C27",
+   "value": "1u",
+   "pins": {
+    "1": "SOM_1V8",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C28",
+   "value": "1u 25V",
+   "pins": {
+    "1": "USB_VBUS",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C29",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C3",
+   "value": "10u 50V",
+   "pins": {
+    "1": "VBAT",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C30",
+   "value": "100n",
+   "pins": {
+    "1": "SOM_1V8",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C31",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C32",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C33",
+   "value": "100n",
+   "pins": {
+    "1": "SOM_1V8",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C34",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C35",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C36",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C37",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C38",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C39",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C4",
+   "value": "100n 50V",
+   "pins": {
+    "1": "VBAT",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C40",
+   "value": "4.7u",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C41",
+   "value": "2.2u",
+   "pins": {
+    "1": "FMU_VCAP1",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C42",
+   "value": "2.2u",
+   "pins": {
+    "1": "FMU_VCAP2",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C43",
+   "value": "12p",
+   "pins": {
+    "1": "FMU_OSC_IN",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C44",
+   "value": "12p",
+   "pins": {
+    "1": "FMU_OSC_OUT",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C45",
+   "value": "100n",
+   "pins": {
+    "1": "FMU_NRST",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C46",
+   "value": "100n",
+   "pins": {
+    "1": "IMU1_REGOUT",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C47",
+   "value": "100n",
+   "pins": {
+    "1": "3V3_SENS",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C48",
+   "value": "2.2u",
+   "pins": {
+    "1": "3V3_SENS",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C49",
+   "value": "100n",
+   "pins": {
+    "1": "3V3_SENS",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C5",
+   "value": "1u",
+   "pins": {
+    "1": "B5V_VCC",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C50",
+   "value": "100n",
+   "pins": {
+    "1": "3V3_SENS",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C51",
+   "value": "100n",
+   "pins": {
+    "1": "3V3_SENS",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C52",
+   "value": "4.7u",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C53",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C54",
+   "value": "100n",
+   "pins": {
+    "1": "SOM_1V8",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C55",
+   "value": "100n",
+   "pins": {
+    "1": "3V3",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C6",
+   "value": "100n",
+   "pins": {
+    "1": "B5V_BOOT",
+    "2": "B5V_SW"
+   }
+  },
+  {
+   "reference": "C7",
+   "value": "22u 16V",
+   "pins": {
+    "1": "5V",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C8",
+   "value": "22u 16V",
+   "pins": {
+    "1": "5V",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "C9",
+   "value": "22u 16V",
+   "pins": {
+    "1": "5V",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "D1",
+   "value": "SMAJ26A",
+   "pins": {
+    "1": "VBAT_IN",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "D2",
+   "value": "RED",
+   "pins": {
+    "1": "LED_R",
+    "2": "LED_R_A"
+   }
+  },
+  {
+   "reference": "D3",
+   "value": "GREEN",
+   "pins": {
+    "1": "LED_G",
+    "2": "LED_G_A"
+   }
+  },
+  {
+   "reference": "D4",
+   "value": "BLUE",
+   "pins": {
+    "1": "LED_B",
+    "2": "LED_B_A"
+   }
+  },
+  {
+   "reference": "FB1",
+   "value": "600R@100MHz",
+   "pins": {
+    "1": "3V3",
+    "2": "3V3_SENS"
+   }
+  },
+  {
+   "reference": "FB2",
+   "value": "600R@100MHz",
+   "pins": {
+    "1": "3V3",
+    "2": "3V3A"
+   }
+  },
+  {
+   "reference": "J1",
+   "value": "DF40C-80DS SoM power/IO",
+   "pins": {
+    "1": "VSOM",
+    "2": "VSOM",
+    "3": "VSOM",
+    "4": "VSOM",
+    "5": "VSOM",
+    "6": "VSOM",
+    "7": "VSOM",
+    "8": "VSOM",
+    "9": "GND",
+    "10": "GND",
+    "11": "GND",
+    "12": "GND",
+    "13": "GND",
+    "14": "GND",
+    "15": "GND",
+    "16": "GND",
+    "17": "SOM_1V8",
+    "18": "SOM_1V8",
+    "19": "SOM_PWR_KEY_N",
+    "20": "SOM_RESET_N",
+    "21": "SOM_FORCE_USB_BOOT",
+    "22": "USB_VBUS",
+    "23": "SOM_DBG_TX",
+    "24": "SOM_DBG_RX",
+    "25": "SOM_FMU_TX",
+    "26": "SOM_FMU_RX",
+    "27": "SOM_FMU_CTS",
+    "28": "SOM_FMU_RTS",
+    "29": "GND",
+    "30": "GND",
+    "31": "USB_DP",
+    "32": "GND",
+    "33": "USB_DM",
+    "34": "GND",
+    "35": "USB_CC1",
+    "36": "USB_CC2",
+    "37": "SOM_CCI0_SCL",
+    "38": "SOM_CCI0_SDA",
+    "39": "SOM_CCI1_SCL",
+    "40": "SOM_CCI1_SDA",
+    "41": "SOM_CAM0_EN",
+    "42": "SOM_CAM1_EN",
+    "43": "SOM_FMU_RST_REQ",
+    "44": "unconnected-(J1-Pin_44-Pad44)",
+    "45": "unconnected-(J1-Pin_45-Pad45)",
+    "46": "unconnected-(J1-Pin_46-Pad46)",
+    "47": "unconnected-(J1-Pin_47-Pad47)",
+    "48": "unconnected-(J1-Pin_48-Pad48)",
+    "49": "unconnected-(J1-Pin_49-Pad49)",
+    "50": "unconnected-(J1-Pin_50-Pad50)",
+    "51": "unconnected-(J1-Pin_51-Pad51)",
+    "52": "unconnected-(J1-Pin_52-Pad52)",
+    "53": "unconnected-(J1-Pin_53-Pad53)",
+    "54": "unconnected-(J1-Pin_54-Pad54)",
+    "55": "unconnected-(J1-Pin_55-Pad55)",
+    "56": "unconnected-(J1-Pin_56-Pad56)",
+    "57": "unconnected-(J1-Pin_57-Pad57)",
+    "58": "unconnected-(J1-Pin_58-Pad58)",
+    "59": "unconnected-(J1-Pin_59-Pad59)",
+    "60": "unconnected-(J1-Pin_60-Pad60)",
+    "61": "unconnected-(J1-Pin_61-Pad61)",
+    "62": "unconnected-(J1-Pin_62-Pad62)",
+    "63": "unconnected-(J1-Pin_63-Pad63)",
+    "64": "unconnected-(J1-Pin_64-Pad64)",
+    "65": "unconnected-(J1-Pin_65-Pad65)",
+    "66": "unconnected-(J1-Pin_66-Pad66)",
+    "67": "unconnected-(J1-Pin_67-Pad67)",
+    "68": "unconnected-(J1-Pin_68-Pad68)",
+    "69": "unconnected-(J1-Pin_69-Pad69)",
+    "70": "unconnected-(J1-Pin_70-Pad70)",
+    "71": "unconnected-(J1-Pin_71-Pad71)",
+    "72": "unconnected-(J1-Pin_72-Pad72)",
+    "73": "GND",
+    "74": "GND",
+    "75": "GND",
+    "76": "GND",
+    "77": "GND",
+    "78": "GND",
+    "79": "GND",
+    "80": "GND"
+   }
+  },
+  {
+   "reference": "J10",
+   "value": "XT30PW-M 2S-6S",
+   "pins": {
+    "1": "GND",
+    "2": "VBAT_IN"
+   }
+  },
+  {
+   "reference": "J2",
+   "value": "DF40C-80DS SoM MIPI-CSI",
+   "pins": {
+    "1": "GND",
+    "2": "GND",
+    "3": "CSI0_CLK_P",
+    "4": "CSI1_CLK_P",
+    "5": "CSI0_CLK_N",
+    "6": "CSI1_CLK_N",
+    "7": "GND",
+    "8": "GND",
+    "9": "CSI0_D0_P",
+    "10": "CSI1_D0_P",
+    "11": "CSI0_D0_N",
+    "12": "CSI1_D0_N",
+    "13": "GND",
+    "14": "GND",
+    "15": "CSI0_D1_P",
+    "16": "CSI1_D1_P",
+    "17": "CSI0_D1_N",
+    "18": "CSI1_D1_N",
+    "19": "GND",
+    "20": "GND",
+    "21": "CSI0_D2_P",
+    "22": "CSI1_D2_P",
+    "23": "CSI0_D2_N",
+    "24": "CSI1_D2_N",
+    "25": "GND",
+    "26": "GND",
+    "27": "CSI0_D3_P",
+    "28": "CSI1_D3_P",
+    "29": "CSI0_D3_N",
+    "30": "CSI1_D3_N",
+    "31": "GND",
+    "32": "GND",
+    "33": "unconnected-(J2-Pin_33-Pad33)",
+    "34": "unconnected-(J2-Pin_34-Pad34)",
+    "35": "unconnected-(J2-Pin_35-Pad35)",
+    "36": "unconnected-(J2-Pin_36-Pad36)",
+    "37": "unconnected-(J2-Pin_37-Pad37)",
+    "38": "unconnected-(J2-Pin_38-Pad38)",
+    "39": "unconnected-(J2-Pin_39-Pad39)",
+    "40": "unconnected-(J2-Pin_40-Pad40)",
+    "41": "unconnected-(J2-Pin_41-Pad41)",
+    "42": "unconnected-(J2-Pin_42-Pad42)",
+    "43": "unconnected-(J2-Pin_43-Pad43)",
+    "44": "unconnected-(J2-Pin_44-Pad44)",
+    "45": "unconnected-(J2-Pin_45-Pad45)",
+    "46": "unconnected-(J2-Pin_46-Pad46)",
+    "47": "unconnected-(J2-Pin_47-Pad47)",
+    "48": "unconnected-(J2-Pin_48-Pad48)",
+    "49": "unconnected-(J2-Pin_49-Pad49)",
+    "50": "unconnected-(J2-Pin_50-Pad50)",
+    "51": "unconnected-(J2-Pin_51-Pad51)",
+    "52": "unconnected-(J2-Pin_52-Pad52)",
+    "53": "unconnected-(J2-Pin_53-Pad53)",
+    "54": "unconnected-(J2-Pin_54-Pad54)",
+    "55": "unconnected-(J2-Pin_55-Pad55)",
+    "56": "unconnected-(J2-Pin_56-Pad56)",
+    "57": "unconnected-(J2-Pin_57-Pad57)",
+    "58": "unconnected-(J2-Pin_58-Pad58)",
+    "59": "unconnected-(J2-Pin_59-Pad59)",
+    "60": "unconnected-(J2-Pin_60-Pad60)",
+    "61": "unconnected-(J2-Pin_61-Pad61)",
+    "62": "unconnected-(J2-Pin_62-Pad62)",
+    "63": "unconnected-(J2-Pin_63-Pad63)",
+    "64": "unconnected-(J2-Pin_64-Pad64)",
+    "65": "unconnected-(J2-Pin_65-Pad65)",
+    "66": "unconnected-(J2-Pin_66-Pad66)",
+    "67": "unconnected-(J2-Pin_67-Pad67)",
+    "68": "unconnected-(J2-Pin_68-Pad68)",
+    "69": "unconnected-(J2-Pin_69-Pad69)",
+    "70": "unconnected-(J2-Pin_70-Pad70)",
+    "71": "unconnected-(J2-Pin_71-Pad71)",
+    "72": "unconnected-(J2-Pin_72-Pad72)",
+    "73": "GND",
+    "74": "GND",
+    "75": "GND",
+    "76": "GND",
+    "77": "GND",
+    "78": "GND",
+    "79": "GND",
+    "80": "GND"
+   }
+  },
+  {
+   "reference": "J20",
+   "value": "CAN1",
+   "pins": {
+    "1": "5V",
+    "2": "CAN1_H",
+    "3": "CAN1_L",
+    "4": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J21",
+   "value": "CAN1",
+   "pins": {
+    "1": "5V",
+    "2": "CAN1_H",
+    "3": "CAN1_L",
+    "4": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J22",
+   "value": "GPS1",
+   "pins": {
+    "1": "5V",
+    "2": "GPS_TX",
+    "3": "GPS_RX",
+    "4": "FMU_I2C1_SCL",
+    "5": "FMU_I2C1_SDA",
+    "6": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J23",
+   "value": "TELEM1",
+   "pins": {
+    "1": "5V",
+    "2": "TELEM1_TX",
+    "3": "TELEM1_RX",
+    "4": "TELEM1_CTS",
+    "5": "TELEM1_RTS",
+    "6": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J24",
+   "value": "I2C1",
+   "pins": {
+    "1": "5V",
+    "2": "FMU_I2C1_SCL",
+    "3": "FMU_I2C1_SDA",
+    "4": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J25",
+   "value": "RC",
+   "pins": {
+    "1": "5V",
+    "2": "RC_RX",
+    "3": "RC_TX",
+    "4": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J26",
+   "value": "MOTORS 1-8",
+   "pins": {
+    "1": "M1",
+    "2": "M2",
+    "3": "M3",
+    "4": "M4",
+    "5": "M5",
+    "6": "M6",
+    "7": "M7",
+    "8": "M8",
+    "9": "GND",
+    "10": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J27",
+   "value": "FMU DEBUG",
+   "pins": {
+    "1": "3V3",
+    "2": "FMU_DBG_TX",
+    "3": "FMU_DBG_RX",
+    "4": "FMU_SWDIO",
+    "5": "FMU_SWCLK",
+    "6": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J28",
+   "value": "FMU USB",
+   "pins": {
+    "1": "FMU_USB_VBUS",
+    "2": "FMU_USB_DM",
+    "3": "FMU_USB_DP",
+    "4": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J29",
+   "value": "FAN 5V",
+   "pins": {
+    "1": "5V",
+    "2": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J3",
+   "value": "SoM debug UART 1V8",
+   "pins": {
+    "1": "SOM_DBG_TX",
+    "2": "SOM_DBG_RX",
+    "3": "GND",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J4",
+   "value": "USB4105-GF-A",
+   "pins": {
+    "A1": "GND",
+    "A4": "USB_VBUS",
+    "A5": "USB_CC1",
+    "A6": "USB_DP",
+    "A7": "USB_DM",
+    "A8": "unconnected-(J4-SBU1-PadA8)",
+    "A9": "USB_VBUS",
+    "A12": "GND",
+    "B1": "GND",
+    "B4": "USB_VBUS",
+    "B5": "USB_CC2",
+    "B6": "USB_DP",
+    "B7": "USB_DM",
+    "B8": "unconnected-(J4-SBU2-PadB8)",
+    "B9": "USB_VBUS",
+    "B12": "GND",
+    "S1": "GND"
+   }
+  },
+  {
+   "reference": "J5",
+   "value": "CSI0 22p FFC",
+   "pins": {
+    "1": "GND",
+    "2": "CSI0_D0_N",
+    "3": "CSI0_D0_P",
+    "4": "GND",
+    "5": "CSI0_D1_N",
+    "6": "CSI0_D1_P",
+    "7": "GND",
+    "8": "CSI0_CLK_N",
+    "9": "CSI0_CLK_P",
+    "10": "GND",
+    "11": "CSI0_D2_N",
+    "12": "CSI0_D2_P",
+    "13": "GND",
+    "14": "CSI0_D3_N",
+    "15": "CSI0_D3_P",
+    "16": "GND",
+    "17": "CSI0_EN_3V3",
+    "18": "unconnected-(J5-Pin_18-Pad18)",
+    "19": "GND",
+    "20": "CSI0_SCL_3V3",
+    "21": "CSI0_SDA_3V3",
+    "22": "3V3",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J6",
+   "value": "CSI1 22p FFC",
+   "pins": {
+    "1": "GND",
+    "2": "CSI1_D0_N",
+    "3": "CSI1_D0_P",
+    "4": "GND",
+    "5": "CSI1_D1_N",
+    "6": "CSI1_D1_P",
+    "7": "GND",
+    "8": "CSI1_CLK_N",
+    "9": "CSI1_CLK_P",
+    "10": "GND",
+    "11": "CSI1_D2_N",
+    "12": "CSI1_D2_P",
+    "13": "GND",
+    "14": "CSI1_D3_N",
+    "15": "CSI1_D3_P",
+    "16": "GND",
+    "17": "CSI1_EN_3V3",
+    "18": "unconnected-(J6-Pin_18-Pad18)",
+    "19": "GND",
+    "20": "CSI1_SCL_3V3",
+    "21": "CSI1_SDA_3V3",
+    "22": "3V3",
+    "MP": "GND"
+   }
+  },
+  {
+   "reference": "J7",
+   "value": "microSD DM3AT",
+   "pins": {
+    "1": "SD_D2",
+    "2": "SD_D3",
+    "3": "SD_CMD",
+    "4": "3V3",
+    "5": "SD_CK",
+    "6": "GND",
+    "7": "SD_D0",
+    "8": "SD_D1",
+    "9": "GND",
+    "10": "unconnected-(J7-DET_A-Pad10)",
+    "11": "GND"
+   }
+  },
+  {
+   "reference": "L1",
+   "value": "6.8u",
+   "pins": {
+    "1": "B5V_SW",
+    "2": "5V"
+   }
+  },
+  {
+   "reference": "L2",
+   "value": "4.7u",
+   "pins": {
+    "1": "BSOM_SW",
+    "2": "VSOM"
+   }
+  },
+  {
+   "reference": "L3",
+   "value": "2.2u",
+   "pins": {
+    "1": "B3V3_SW",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "Q1",
+   "value": "2N7002",
+   "pins": {
+    "1": "SOM_FMU_RST_REQ",
+    "2": "GND",
+    "3": "FMU_NRST"
+   }
+  },
+  {
+   "reference": "R1",
+   "value": "2m 1%",
+   "pins": {
+    "1": "VBAT_IN",
+    "2": "VBAT"
+   }
+  },
+  {
+   "reference": "R10",
+   "value": "453k 1%",
+   "pins": {
+    "1": "3V3",
+    "2": "B3V3_FB"
+   }
+  },
+  {
+   "reference": "R11",
+   "value": "100k 1%",
+   "pins": {
+    "1": "B3V3_FB",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R12",
+   "value": "1k",
+   "pins": {
+    "1": "EDL_PU",
+    "2": "SOM_1V8"
+   }
+  },
+  {
+   "reference": "R13",
+   "value": "5.1k",
+   "pins": {
+    "1": "USB_CC1",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R14",
+   "value": "5.1k",
+   "pins": {
+    "1": "USB_CC2",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R15",
+   "value": "100k",
+   "pins": {
+    "1": "SOM_CAM0_EN",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R16",
+   "value": "100k",
+   "pins": {
+    "1": "SOM_CAM1_EN",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R17",
+   "value": "10k",
+   "pins": {
+    "1": "FMU_BOOT0",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R18",
+   "value": "100k",
+   "pins": {
+    "1": "SOM_FMU_RST_REQ",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R19",
+   "value": "1k",
+   "pins": {
+    "1": "3V3",
+    "2": "LED_R_A"
+   }
+  },
+  {
+   "reference": "R2",
+   "value": "100k",
+   "pins": {
+    "1": "VBAT",
+    "2": "B5V_EN"
+   }
+  },
+  {
+   "reference": "R20",
+   "value": "1k",
+   "pins": {
+    "1": "3V3",
+    "2": "LED_G_A"
+   }
+  },
+  {
+   "reference": "R21",
+   "value": "1k",
+   "pins": {
+    "1": "3V3",
+    "2": "LED_B_A"
+   }
+  },
+  {
+   "reference": "R22",
+   "value": "10k",
+   "pins": {
+    "1": "5V",
+    "2": "FMU_5V_SENSE"
+   }
+  },
+  {
+   "reference": "R23",
+   "value": "10k",
+   "pins": {
+    "1": "FMU_5V_SENSE",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R24",
+   "value": "10k",
+   "pins": {
+    "1": "IMU1_CS",
+    "2": "3V3_SENS"
+   }
+  },
+  {
+   "reference": "R25",
+   "value": "22R",
+   "pins": {
+    "1": "IMU2_SDO_ACC",
+    "2": "IMU2_MISO"
+   }
+  },
+  {
+   "reference": "R26",
+   "value": "22R",
+   "pins": {
+    "1": "IMU2_SDO_GYRO",
+    "2": "IMU2_MISO"
+   }
+  },
+  {
+   "reference": "R27",
+   "value": "10k",
+   "pins": {
+    "1": "IMU2_CS_ACC",
+    "2": "3V3_SENS"
+   }
+  },
+  {
+   "reference": "R28",
+   "value": "10k",
+   "pins": {
+    "1": "IMU2_CS_GYRO",
+    "2": "3V3_SENS"
+   }
+  },
+  {
+   "reference": "R29",
+   "value": "2.2k",
+   "pins": {
+    "1": "FMU_I2C2_SCL",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R3",
+   "value": "100k 1%",
+   "pins": {
+    "1": "5V",
+    "2": "B5V_FB"
+   }
+  },
+  {
+   "reference": "R30",
+   "value": "2.2k",
+   "pins": {
+    "1": "FMU_I2C2_SDA",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R31",
+   "value": "2.2k",
+   "pins": {
+    "1": "FMU_I2C1_SCL",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R32",
+   "value": "2.2k",
+   "pins": {
+    "1": "FMU_I2C1_SDA",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R33",
+   "value": "47k",
+   "pins": {
+    "1": "SD_D0",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R34",
+   "value": "47k",
+   "pins": {
+    "1": "SD_D1",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R35",
+   "value": "47k",
+   "pins": {
+    "1": "SD_D2",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R36",
+   "value": "47k",
+   "pins": {
+    "1": "SD_D3",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R37",
+   "value": "47k",
+   "pins": {
+    "1": "SD_CMD",
+    "2": "3V3"
+   }
+  },
+  {
+   "reference": "R38",
+   "value": "120R",
+   "pins": {
+    "1": "CAN1_H",
+    "2": "CAN1_L"
+   }
+  },
+  {
+   "reference": "R39",
+   "value": "10k",
+   "pins": {
+    "1": "LINK_OE",
+    "2": "SOM_1V8"
+   }
+  },
+  {
+   "reference": "R4",
+   "value": "24.9k 1%",
+   "pins": {
+    "1": "B5V_FB",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R40",
+   "value": "5.1k",
+   "pins": {
+    "1": "FMU_USB_VBUS",
+    "2": "FMU_USB_VBUS_SENSE"
+   }
+  },
+  {
+   "reference": "R41",
+   "value": "10k",
+   "pins": {
+    "1": "FMU_USB_VBUS_SENSE",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R5",
+   "value": "100k",
+   "pins": {
+    "1": "5V",
+    "2": "B5V_PG"
+   }
+  },
+  {
+   "reference": "R6",
+   "value": "100k",
+   "pins": {
+    "1": "VBAT",
+    "2": "BSOM_EN"
+   }
+  },
+  {
+   "reference": "R7",
+   "value": "100k 1%",
+   "pins": {
+    "1": "VSOM",
+    "2": "BSOM_FB"
+   }
+  },
+  {
+   "reference": "R8",
+   "value": "35.7k 1%",
+   "pins": {
+    "1": "BSOM_FB",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "R9",
+   "value": "100k",
+   "pins": {
+    "1": "VSOM",
+    "2": "BSOM_PG"
+   }
+  },
+  {
+   "reference": "SW1",
+   "value": "PWR",
+   "pins": {
+    "1": "SOM_PWR_KEY_N",
+    "2": "GND"
+   }
+  },
+  {
+   "reference": "SW2",
+   "value": "EDL",
+   "pins": {
+    "1": "SOM_FORCE_USB_BOOT",
+    "2": "EDL_PU"
+   }
+  },
+  {
+   "reference": "U1",
+   "value": "STM32H743VIT6",
+   "pins": {
+    "1": "IMU2_SCK",
+    "2": "IMU2_CS_ACC",
+    "3": "IMU2_CS_GYRO",
+    "4": "IMU2_MISO",
+    "5": "IMU2_MOSI",
+    "6": "3V3",
+    "7": "unconnected-(U1-PC13-Pad7)",
+    "8": "unconnected-(U1-PC14-Pad8)",
+    "9": "unconnected-(U1-PC15-Pad9)",
+    "10": "GND",
+    "11": "3V3",
+    "12": "FMU_OSC_IN",
+    "13": "FMU_OSC_OUT",
+    "14": "FMU_NRST",
+    "15": "FMU_5V_SENSE",
+    "16": "unconnected-(U1-PC1-Pad16)",
+    "17": "unconnected-(U1-PC2_C-Pad17)",
+    "18": "unconnected-(U1-PC3_C-Pad18)",
+    "19": "GND",
+    "20": "3V3A",
+    "21": "3V3A",
+    "22": "M5",
+    "23": "M6",
+    "24": "M7",
+    "25": "M8",
+    "26": "GND",
+    "27": "3V3",
+    "28": "IMU1_CS",
+    "29": "IMU1_SCK",
+    "30": "IMU1_MISO",
+    "31": "IMU1_MOSI",
+    "32": "unconnected-(U1-PC4-Pad32)",
+    "33": "unconnected-(U1-PC5-Pad33)",
+    "34": "IMU1_INT",
+    "35": "IMU2_INT_ACC",
+    "36": "IMU2_INT_GYRO",
+    "37": "FMU_DBG_RX",
+    "38": "FMU_DBG_TX",
+    "39": "M1",
+    "40": "unconnected-(U1-PE10-Pad40)",
+    "41": "M2",
+    "42": "unconnected-(U1-PE12-Pad42)",
+    "43": "M3",
+    "44": "M4",
+    "45": "unconnected-(U1-PE15-Pad45)",
+    "46": "FMU_I2C2_SCL",
+    "47": "FMU_I2C2_SDA",
+    "48": "FMU_VCAP1",
+    "49": "GND",
+    "50": "3V3",
+    "51": "unconnected-(U1-PB12-Pad51)",
+    "52": "unconnected-(U1-PB13-Pad52)",
+    "53": "unconnected-(U1-PB14-Pad53)",
+    "54": "unconnected-(U1-PB15-Pad54)",
+    "55": "FMU_SOM_TX",
+    "56": "FMU_SOM_RX",
+    "57": "unconnected-(U1-PD10-Pad57)",
+    "58": "FMU_SOM_CTS",
+    "59": "FMU_SOM_RTS",
+    "60": "LED_R",
+    "61": "LED_G",
+    "62": "LED_B",
+    "63": "RC_TX",
+    "64": "RC_RX",
+    "65": "SD_D0",
+    "66": "SD_D1",
+    "67": "unconnected-(U1-PA8-Pad67)",
+    "68": "FMU_USB_VBUS_SENSE",
+    "69": "unconnected-(U1-PA10-Pad69)",
+    "70": "FMU_USB_DM",
+    "71": "FMU_USB_DP",
+    "72": "FMU_SWDIO",
+    "73": "FMU_VCAP2",
+    "74": "GND",
+    "75": "3V3",
+    "76": "FMU_SWCLK",
+    "77": "unconnected-(U1-PA15-Pad77)",
+    "78": "SD_D2",
+    "79": "SD_D3",
+    "80": "SD_CK",
+    "81": "CAN1_RX",
+    "82": "CAN1_TX",
+    "83": "SD_CMD",
+    "84": "TELEM1_CTS",
+    "85": "TELEM1_RTS",
+    "86": "TELEM1_TX",
+    "87": "TELEM1_RX",
+    "88": "unconnected-(U1-PD7-Pad88)",
+    "89": "unconnected-(U1-PB3-Pad89)",
+    "90": "unconnected-(U1-PB4-Pad90)",
+    "91": "unconnected-(U1-PB5-Pad91)",
+    "92": "GPS_TX",
+    "93": "GPS_RX",
+    "94": "FMU_BOOT0",
+    "95": "FMU_I2C1_SCL",
+    "96": "FMU_I2C1_SDA",
+    "97": "unconnected-(U1-PE0-Pad97)",
+    "98": "unconnected-(U1-PE1-Pad98)",
+    "99": "GND",
+    "100": "3V3"
+   }
+  },
+  {
+   "reference": "U10",
+   "value": "INA226",
+   "pins": {
+    "1": "GND",
+    "2": "GND",
+    "3": "unconnected-(U10-~{Alert}-Pad3)",
+    "4": "FMU_I2C2_SDA",
+    "5": "FMU_I2C2_SCL",
+    "6": "3V3",
+    "7": "GND",
+    "8": "VBAT",
+    "9": "VBAT",
+    "10": "VBAT_IN"
+   }
+  },
+  {
+   "reference": "U11",
+   "value": "LMR33630ADDA",
+   "pins": {
+    "1": "GND",
+    "2": "VBAT",
+    "3": "B5V_EN",
+    "4": "B5V_PG",
+    "5": "B5V_FB",
+    "6": "B5V_VCC",
+    "7": "B5V_BOOT",
+    "8": "B5V_SW",
+    "9": "GND"
+   }
+  },
+  {
+   "reference": "U12",
+   "value": "LMR33630ADDA",
+   "pins": {
+    "1": "GND",
+    "2": "VBAT",
+    "3": "BSOM_EN",
+    "4": "BSOM_PG",
+    "5": "BSOM_FB",
+    "6": "BSOM_VCC",
+    "7": "BSOM_BOOT",
+    "8": "BSOM_SW",
+    "9": "GND"
+   }
+  },
+  {
+   "reference": "U13",
+   "value": "TLV62569DBV",
+   "pins": {
+    "1": "5V",
+    "2": "GND",
+    "3": "B3V3_SW",
+    "4": "5V",
+    "5": "B3V3_FB"
+   }
+  },
+  {
+   "reference": "U2",
+   "value": "ICM-20602",
+   "pins": {
+    "1": "3V3_SENS",
+    "2": "IMU1_SCK",
+    "3": "IMU1_MOSI",
+    "4": "IMU1_MISO",
+    "5": "IMU1_CS",
+    "6": "IMU1_INT",
+    "7": "unconnected-(U2-RESV-Pad7)",
+    "8": "GND",
+    "9": "GND",
+    "10": "GND",
+    "11": "GND",
+    "12": "GND",
+    "13": "GND",
+    "14": "IMU1_REGOUT",
+    "15": "GND",
+    "16": "3V3_SENS"
+   }
+  },
+  {
+   "reference": "U20",
+   "value": "USBLC6-2SC6",
+   "pins": {
+    "1": "USB_DP",
+    "2": "GND",
+    "3": "USB_DM",
+    "4": "USB_DM",
+    "5": "USB_VBUS",
+    "6": "USB_DP"
+   }
+  },
+  {
+   "reference": "U21",
+   "value": "TXS0104EPW",
+   "pins": {
+    "1": "SOM_1V8",
+    "2": "SOM_CCI0_SCL",
+    "3": "SOM_CCI0_SDA",
+    "4": "SOM_CAM0_EN",
+    "5": "unconnected-(U21-A4-Pad5)",
+    "6": "unconnected-(U21-NC-Pad6)",
+    "7": "GND",
+    "8": "SOM_1V8",
+    "9": "unconnected-(U21-NC-Pad9)",
+    "10": "unconnected-(U21-B4-Pad10)",
+    "11": "CSI0_EN_3V3",
+    "12": "CSI0_SDA_3V3",
+    "13": "CSI0_SCL_3V3",
+    "14": "3V3"
+   }
+  },
+  {
+   "reference": "U22",
+   "value": "TXS0104EPW",
+   "pins": {
+    "1": "SOM_1V8",
+    "2": "SOM_CCI1_SCL",
+    "3": "SOM_CCI1_SDA",
+    "4": "SOM_CAM1_EN",
+    "5": "unconnected-(U22-A4-Pad5)",
+    "6": "unconnected-(U22-NC-Pad6)",
+    "7": "GND",
+    "8": "SOM_1V8",
+    "9": "unconnected-(U22-NC-Pad9)",
+    "10": "unconnected-(U22-B4-Pad10)",
+    "11": "CSI1_EN_3V3",
+    "12": "CSI1_SDA_3V3",
+    "13": "CSI1_SCL_3V3",
+    "14": "3V3"
+   }
+  },
+  {
+   "reference": "U3",
+   "value": "BMI088",
+   "pins": {
+    "1": "unconnected-(U3-INT2-Pad1)",
+    "2": "GND",
+    "3": "3V3_SENS",
+    "4": "GND",
+    "5": "IMU2_CS_GYRO",
+    "6": "GND",
+    "7": "GND",
+    "8": "IMU2_SCK",
+    "9": "IMU2_MOSI",
+    "10": "IMU2_SDO_GYRO",
+    "11": "3V3_SENS",
+    "12": "IMU2_INT_GYRO",
+    "13": "unconnected-(U3-INT4-Pad13)",
+    "14": "IMU2_CS_ACC",
+    "15": "IMU2_SDO_ACC",
+    "16": "IMU2_INT_ACC"
+   }
+  },
+  {
+   "reference": "U4",
+   "value": "MS5611-01BA03",
+   "pins": {
+    "1": "3V3_SENS",
+    "2": "3V3_SENS",
+    "3": "GND",
+    "4": "GND",
+    "5": "GND",
+    "6": "unconnected-(U4-SDO-Pad6)",
+    "7": "FMU_I2C2_SDA",
+    "8": "FMU_I2C2_SCL"
+   }
+  },
+  {
+   "reference": "U5",
+   "value": "TCAN332D",
+   "pins": {
+    "1": "CAN1_TX",
+    "2": "GND",
+    "3": "3V3",
+    "4": "CAN1_RX",
+    "5": "unconnected-(U5-NC-Pad5)",
+    "6": "CAN1_L",
+    "7": "CAN1_H",
+    "8": "unconnected-(U5-NC-Pad8)"
+   }
+  },
+  {
+   "reference": "U6",
+   "value": "TXB0104PW",
+   "pins": {
+    "1": "SOM_1V8",
+    "2": "SOM_FMU_RX",
+    "3": "SOM_FMU_TX",
+    "4": "SOM_FMU_CTS",
+    "5": "SOM_FMU_RTS",
+    "6": "unconnected-(U6-NC-Pad6)",
+    "7": "GND",
+    "8": "LINK_OE",
+    "9": "unconnected-(U6-NC-Pad9)",
+    "10": "FMU_SOM_CTS",
+    "11": "FMU_SOM_RTS",
+    "12": "FMU_SOM_RX",
+    "13": "FMU_SOM_TX",
+    "14": "3V3"
+   }
+  },
+  {
+   "reference": "Y1",
+   "value": "16MHz 10pF",
+   "pins": {
+    "1": "FMU_OSC_IN",
+    "2": "GND",
+    "3": "FMU_OSC_OUT",
+    "4": "GND"
+   }
+  }
+ ],
+ "basis": "onboard snapshot of board.kicad_pcb: footprint set, values and pad nets"
+}
